@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this software and consult PRIOR_WORK.md for earlier constructions."
+title: "Erdős 273 — Certificates for covering systems with prime-minus-one moduli"
+version: 0.1.0
+date-released: 2026-12-30
+license: Apache-2.0
+authors:
+  - family-names: Martini
+    given-names: Nicolas Fernando
+    email: nmartini.dev@gmail.com
+repository-code: "https://github.com/rolottr/erdos-273-p-minus-one-fractions"

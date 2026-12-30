@@ -1,0 +1,19 @@
+name = "erdos273"
+defaultTargets = ["Erdos273", "Selfridge", "Bridge", "Half"]
+
+[[require]]
+name = "formal_conjectures"
+git = "https://github.com/google-deepmind/formal-conjectures"
+rev = "2512c4587496855544953c73874432e58fa3ab6d"
+
+[[lean_lib]]
+name = "Erdos273"
+
+[[lean_lib]]
+name = "Selfridge"
+
+[[lean_lib]]
+name = "Bridge"
+
+[[lean_lib]]
+name = "Half"

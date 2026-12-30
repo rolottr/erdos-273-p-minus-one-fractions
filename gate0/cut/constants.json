@@ -1,0 +1,11 @@
+{
+  "constants": {
+    "base": 34927200,
+    "kill": 2569673,
+    "fold": 2853655,
+    "six_max": 3102284,
+    "six_fold": 3449598
+  },
+  "script": "verify.py",
+  "script_sha256": "89878e815462a3248234faa0a6e1ff3ad8c2961d9fd044475f38e4f03aca1015"
+}

@@ -1,0 +1,16 @@
+{
+  "constants": {
+    "period": 1663200,
+    "divisors": 288,
+    "base_rows": 99,
+    "minimum_left": 363089,
+    "sieve": 214,
+    "first_triple": 318096,
+    "pairs": 300999,
+    "triples": 336310,
+    "block_cap": 336310,
+    "deficit": 26779
+  },
+  "script": "verify.py",
+  "script_sha256": "8d63745e5b62ebaa8f280b0a166ceca71206f52b8191f9066f43ac624ff19bc2"
+}

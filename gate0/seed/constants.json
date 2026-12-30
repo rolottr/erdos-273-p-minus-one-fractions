@@ -1,0 +1,12 @@
+{
+  "constants": {
+    "starts": 55812,
+    "overlap_starts": 87576,
+    "total": 168,
+    "worst": 86,
+    "overlap_total": 198,
+    "overlap_worst": 107
+  },
+  "script": "verify.py",
+  "script_sha256": "a86a84e0c0a753c3886c35a320c85955b381ca14e380d019ce1e74de7f0e5c4f"
+}

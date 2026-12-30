@@ -1,0 +1,17 @@
+{
+  "constants": {
+    "balanced": 6864,
+    "direct": 1412487561597,
+    "margin": 16652186719,
+    "passes": 1218,
+    "pooled": 13180,
+    "seed_bad": 196278,
+    "seed_gap": 29877,
+    "seed_holes": 226155,
+    "table": "aa891ffa256b031e9450bbc955518f2748f11a22d328586c81438eb013571424",
+    "tail": 562500000,
+    "unary": 570297751684
+  },
+  "script": "verify.py",
+  "script_sha256": "fa05f65ace005f1fdd9427763e041b5d002a64b97ee44782f187460c633089a3"
+}
